@@ -1,0 +1,24 @@
+{
+  "name": "@brees-kerv/aoc-utils",
+  "version": "1.0.0",
+  "description": "Shared utils for Advent of Code problems",
+  "main": "dist/utils.js",
+  "types": "dist/utils.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/utils.d.ts",
+      "default": "./dist/utils.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rimraf dist",
+    "prebuild": "npm run clean"
+  },
+  "author": "B Rees",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@brees-kerv/aoc-2026-tsconfig": "workspace:"
+  }
+}

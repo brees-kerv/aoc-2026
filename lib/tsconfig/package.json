@@ -1,0 +1,13 @@
+{
+  "name": "@brees-kerv/aoc-2026-tsconfig",
+  "version": "1.0.0",
+  "description": "TypeScript configuration for AOC 2026",
+  "main": "index.js",
+  "files": ["tsconfig.json"],
+  "scripts": {
+  },
+  "keywords": [],
+  "author": "B Rees",
+  "license": "MIT",
+  "type": "module"
+}

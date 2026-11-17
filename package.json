@@ -1,0 +1,41 @@
+{
+  "name": "@brees-kerv/aoc-2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "day01a": "npx nx run-a @brees-kerv/aoc-2026-day01",
+    "day01b": "npx nx run-b @brees-kerv/aoc-2026-day01",
+    "build": "nx run-many -t build",
+    "typecheck": "tsc -b tsconfig.monorepo.json",
+    "test": "nx run-many -t test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brees-kerv/aoc-2026.git"
+  },
+  "keywords": [
+    "AOC"
+  ],
+  "author": "B Rees",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/brees-kerv/aoc-2026/issues"
+  },
+  "homepage": "https://github.com/brees-kerv/aoc-2026#readme",
+  "devDependencies": {
+    "@nx/jest": "^24.0.6",
+    "@types/node": "^26.6.6",
+    "jest": "^30.5.2",
+    "nx": "^24.0.6",
+    "rimraf": "^6.1.4",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "typescript": "^7.0.0"
+  },
+  "workspaces": [
+    "lib/*"
+  ]
+}

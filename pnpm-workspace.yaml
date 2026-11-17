@@ -1,0 +1,5 @@
+packages:
+  - lib/*
+allowBuilds:
+  '@parcel/watcher': true
+  nx: true
