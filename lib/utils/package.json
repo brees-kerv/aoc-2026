@@ -1,5 +1,6 @@
 {
-  "name": "@brees-kerv/aoc-utils",
+  "name": "@aoc/utils",
+  "private": true,
   "version": "1.0.0",
   "description": "Shared utils for Advent of Code problems",
   "main": "dist/utils.js",
@@ -19,6 +20,6 @@
   "license": "MIT",
   "type": "module",
   "devDependencies": {
-    "@brees-kerv/aoc-2026-tsconfig": "workspace:"
+    "@aoc/tsconfig": "workspace:"
   }
 }

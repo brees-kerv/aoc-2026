@@ -1,7 +1,16 @@
 {
-  "extends": "@brees-kerv/aoc-2026-tsconfig",
-  "include": ["src"],
-  "references": [{ "path": "../utils" }],
+  "extends": "@aoc/tsconfig",
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "src/**/*.test.ts"
+  ],
+  "references": [
+    {
+      "path": "../utils"
+    }
+  ],
   "compilerOptions": {
     "rootDir": "src",
     "composite": true,

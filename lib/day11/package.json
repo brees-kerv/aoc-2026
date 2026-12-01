@@ -1,0 +1,22 @@
+{
+  "name": "@aoc/day11",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Day 11 Solution",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "tsc -b",
+    "prebuild": "npm run clean",
+    "run-a": "node ./dist/a.js",
+    "run-b": "node ./dist/b.js",
+    "test": "vitest run"
+  },
+  "author": "B Rees",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@aoc/tsconfig": "workspace:",
+    "@aoc/utils": "workspace:"
+  }
+}

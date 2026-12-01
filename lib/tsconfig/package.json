@@ -1,5 +1,6 @@
 {
-  "name": "@brees-kerv/aoc-2026-tsconfig",
+  "name": "@aoc/tsconfig",
+  "private": true,
   "version": "1.0.0",
   "description": "TypeScript configuration for AOC 2026",
   "main": "index.js",

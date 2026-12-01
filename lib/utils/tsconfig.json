@@ -1,5 +1,5 @@
 {
-  "extends": "@brees-kerv/aoc-2026-tsconfig",
+  "extends": "@aoc/tsconfig",
   "include": ["src"],
   "compilerOptions": {
     "rootDir": "./src",

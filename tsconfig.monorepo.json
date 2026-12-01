@@ -1,4 +1,44 @@
 {
   "files": [],
-  "references": [{ "path": "lib/utils" }, { "path": "lib/day01" }]
+  "references": [
+    {
+      "path": "lib/utils"
+    },
+    {
+      "path": "lib/day01"
+    },
+    {
+      "path": "lib/day02"
+    },
+    {
+      "path": "lib/day03"
+    },
+    {
+      "path": "lib/day04"
+    },
+    {
+      "path": "lib/day05"
+    },
+    {
+      "path": "lib/day06"
+    },
+    {
+      "path": "lib/day07"
+    },
+    {
+      "path": "lib/day08"
+    },
+    {
+      "path": "lib/day09"
+    },
+    {
+      "path": "lib/day10"
+    },
+    {
+      "path": "lib/day11"
+    },
+    {
+      "path": "lib/day12"
+    }
+  ]
 }

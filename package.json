@@ -1,12 +1,35 @@
 {
-  "name": "@brees-kerv/aoc-2026",
+  "name": "aoc-2026",
+  "private": true,
   "version": "1.0.0",
   "description": "Advent of Code 2026",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "day01a": "npx nx run-a @brees-kerv/aoc-2026-day01",
-    "day01b": "npx nx run-b @brees-kerv/aoc-2026-day01",
+    "day01a": "npx nx run-a @aoc/day01",
+    "day01b": "npx nx run-b @aoc/day01",
+    "day02a": "npx nx run-a @aoc/day02",
+    "day02b": "npx nx run-b @aoc/day02",
+    "day03a": "npx nx run-a @aoc/day03",
+    "day03b": "npx nx run-b @aoc/day03",
+    "day04a": "npx nx run-a @aoc/day04",
+    "day04b": "npx nx run-b @aoc/day04",
+    "day05a": "npx nx run-a @aoc/day05",
+    "day05b": "npx nx run-b @aoc/day05",
+    "day06a": "npx nx run-a @aoc/day06",
+    "day06b": "npx nx run-b @aoc/day06",
+    "day07a": "npx nx run-a @aoc/day07",
+    "day07b": "npx nx run-b @aoc/day07",
+    "day08a": "npx nx run-a @aoc/day08",
+    "day08b": "npx nx run-b @aoc/day08",
+    "day09a": "npx nx run-a @aoc/day09",
+    "day09b": "npx nx run-b @aoc/day09",
+    "day10a": "npx nx run-a @aoc/day10",
+    "day10b": "npx nx run-b @aoc/day10",
+    "day11a": "npx nx run-a @aoc/day11",
+    "day11b": "npx nx run-b @aoc/day11",
+    "day12a": "npx nx run-a @aoc/day12",
+    "day12b": "npx nx run-b @aoc/day12",
     "build": "nx run-many -t build",
     "typecheck": "tsc -b tsconfig.monorepo.json",
     "test": "nx run-many -t test"
@@ -25,12 +48,11 @@
   },
   "homepage": "https://github.com/brees-kerv/aoc-2026#readme",
   "devDependencies": {
-    "@nx/jest": "^24.0.6",
     "@types/node": "^26.6.6",
-    "jest": "^30.5.2",
     "nx": "^24.0.6",
     "rimraf": "^6.1.4",
-    "ts-node": "^10.9.2"
+    "ts-node": "^10.9.2",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "typescript": "^7.0.0"
